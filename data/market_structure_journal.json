@@ -1,0 +1,720 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-03-18T19:54:40+00:00",
+    "btc_spot_price": 71073.25,
+    "macro_trend": "bear",
+    "macro_detail": "24h: -$3,429 (74,511 \u2192 71,082). 15 down / 9 up hourly candles. Last 4h hourly: bear(-154), bull(+281), bear(-498), bear(-15). Grinding lower with occasional bounces that get sold.",
+    "micro_trend": "bear",
+    "micro_detail": "SMA5 < SMA20 bearish cross ($251 gap). Price at 14% of 4h range \u2014 near the bottom. Last 1h: 5 up / 7 down. Extended selling since 18:00 with brief dead cat bounces.",
+    "rsi_regime": "oversold",
+    "rsi_value": 32.2,
+    "rsi_note": "RSI hit 22.3 earlier, recovered to 47, now back down to 32. Staying in oversold territory \u2014 no sustained recovery. Buyers getting exhausted on each bounce attempt.",
+    "order_book_regime": "bid-heavy",
+    "order_book_imbalance": 0.2427,
+    "order_book_note": "Order book oscillates between bid-heavy and ask-heavy every 5-10 minutes. Not a reliable directional signal in this regime \u2014 walls get eaten quickly. Bid walls reformed at $71,054 (4.73 BTC) but similar ones broke earlier.",
+    "funding_sentiment": "longs_pay",
+    "funding_rate": 2.418e-05,
+    "funding_note": "Slightly positive = longs paying shorts. Very mild, not a strong signal. Has been static all session.",
+    "open_interest_btc": 86812.175,
+    "open_interest_note": "OI increased from 86,381 to 86,812 during the selloff (+431 BTC). Rising OI + falling price = new short positions being opened. Bearish confirmation.",
+    "key_levels": {
+      "support_4h": 70933.85,
+      "resistance_4h": 72000.5,
+      "current_range_position_pct": 14,
+      "note": "Price near 4h low ($70,934). If this breaks, next support unclear \u2014 could accelerate. Above $71,342 (last window's beat) would signal bounce."
+    },
+    "prediction_performance": {
+      "record": "6W-2L",
+      "win_rate_pct": 75,
+      "current_streak": "3W (all Down calls)",
+      "note": "Down bias has been very profitable in this regime. Both losses came from Up calls during choppy/transition periods (#4, #5). Lesson: don't fight the trend."
+    },
+    "shifts_observed": [
+      "Macro shifted decisively bearish around 18:00 \u2014 the $498 hourly bear candle was a regime change, not just a dip",
+      "Order book bid walls are forming but getting eaten repeatedly \u2014 buyers stepping in but failing to hold",
+      "RSI staying in oversold territory without bouncing to neutral = strong trend, not a reversal signal",
+      "Polymarket odds consistently lag the BTC price move by several minutes \u2014 price leads, odds follow",
+      "6-candle bear streak earlier was our strongest signal \u2014 candle momentum > order book imbalance in trending markets"
+    ],
+    "notes_for_future_self": [
+      "TREND REGIME: In clear trends, trust candle momentum over order book. The +0.63 bid imbalance at #9 entry was a trap \u2014 the wall got eaten. Candle count was right.",
+      "DEAD CAT BOUNCES: After big dumps ($500+), bounces (+$200-300) get fully retraced. Don't call Up on a bounce unless RSI recovers above 50 AND SMA cross flips.",
+      "POLYMARKET ODDS LAG: When price drops $100+, odds take 5-10min to catch up. This creates edge \u2014 we can predict Down before odds reflect it.",
+      "RECALIBRATION VALUE: Holding #7 through +$50 adverse move was correct \u2014 the thesis (post-bounce exhaustion) was right, just needed time. Patience in recals is paying off.",
+      "TAKE PROFIT WORKS: #6 take_profit at 96.5% locked in the win cleanly. Use it when >85% + <5min.",
+      "LOSSES: Both from Up calls in transition zones. Be more cautious calling Up when macro is bearish, even if order book looks supportive.",
+      "CURRENT STATE: Price at 14% of 4h range, near support at $70,934. If this breaks, Down becomes easy. If it holds, watch for RSI divergence before calling Up."
+    ]
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-03-18T20:07:59+00:00",
+    "btc_spot_price": 70737.09,
+    "macro_trend": "bear",
+    "macro_detail": "24h: -$3,778 ($74,507 \u2192 $70,729). 15 down / 9 up hourly candles. Last 6h: bull(+275), bear(-154), bull(+281), bear(-498), bear(-24), bear(-343). The 20:00 hour is printing another strong bear candle (-$343 so far). Selloff accelerating \u2014 not decelerating.",
+    "micro_trend": "bear",
+    "micro_detail": "SMA5 < SMA20 bearish cross ($253 gap). Price at 1% of 4h range \u2014 literally at the floor. Last 1h: 2 up / 10 down. Last 2h: 10 up / 14 down. Selling intensified since last journal entry. Price broke below previous $70,934 support.",
+    "rsi_regime": "oversold",
+    "rsi_value": 36.6,
+    "rsi_note": "RSI at 36.6, oscillating between 22-47 for the past 2 hours without ever reaching neutral (50+). Persistent oversold = strong trend, not a reversal setup. Each RSI bounce gets sold.",
+    "order_book_regime": "ask-heavy",
+    "order_book_imbalance": -0.7679,
+    "order_book_note": "Extreme ask-heavy (-0.77). 32 BTC on asks vs 4 BTC on bids = 8:1 ratio. This is a regime shift from last entry (+0.24 bid-heavy). Sellers are overwhelming. Ask wall at $70,741 (3.9 BTC) is substantial. Bid wall only 1.5 BTC at $70,724 \u2014 paper thin.",
+    "funding_sentiment": "longs_pay",
+    "funding_rate": 2.418e-05,
+    "funding_note": "Unchanged at +0.002418%. Static all session. Not a useful signal in this regime.",
+    "open_interest_btc": 86592.014,
+    "open_interest_note": "OI DROPPED from 86,812 to 86,592 (-220 BTC). Falling OI + falling price = longs closing/getting liquidated. This is a capitulation signal, not new short building. Previous entry showed rising OI (new shorts), now it's longs exiting. Phase shift: from 'shorts pressing' to 'longs capitulating'.",
+    "key_levels": {
+      "support_4h": 70721.77,
+      "resistance_4h": 72000.5,
+      "current_range_position_pct": 1,
+      "note": "Previous $70,934 support BROKE. New 4h low at $70,722. Price testing new lows. Next meaningful support unclear \u2014 $70,000 is psychological. If $70,700 breaks, could see rapid flush to $70,000."
+    },
+    "prediction_performance": {
+      "record": "6W-3L",
+      "win_rate_pct": 67,
+      "current_streak": "1L (#9 lost to +$6.60 last-minute bounce)",
+      "note": "#9 loss was painful \u2014 had -$99 cushion that evaporated in last 4 minutes. Now back to Down calls (#10 active, currently -$335 below beat). Win rate dropped from 75% to 67%. All 3 losses were: #4 Up in bear, #5 Up in bear, #9 Down that got bounced at expiry."
+    },
+    "shifts_observed": [
+      "SUPPORT BROKE: $70,934 level from last journal broke cleanly. No bounce, just sliced through.",
+      "OI REGIME SHIFT: Was rising OI (shorts building) \u2192 now falling OI (longs liquidating). This is a later stage of the selloff \u2014 forced sellers, not just bears pressing.",
+      "ORDER BOOK FLIPPED EXTREME: From +0.24 bid-heavy to -0.77 ask-heavy in 1 hour. The bid support thesis is dead in this regime.",
+      "SELL ACCELERATION: 20:00 hourly candle at -$343 already, with 52 minutes left in the hour. Could be the biggest bear candle of the day.",
+      "PRICE RANGE COLLAPSED: At 1% of 4h range = absolute floor. Either this is capitulation (bounce coming) or a breakdown (more pain).",
+      "LAST-MINUTE BOUNCES ARE REAL: #9 taught us that even -$99 cushions can evaporate. Must factor this into late-window recalibrations."
+    ],
+    "notes_for_future_self": [
+      "CAPITULATION WATCH: Falling OI + extreme ask imbalance + new lows = potential capitulation. If a massive volume spike appears on a 5-min candle followed by a hammer/doji, that could be THE reversal signal. Don't call Up early though \u2014 wait for confirmation.",
+      "DOWN BIAS STILL CORRECT: Despite #9 loss, macro is clearly bear. Keep calling Down until we see: (1) RSI sustained above 50, (2) SMA cross flip, (3) hourly bull candle reclaiming $71,000+.",
+      "$70,000 PSYCH LEVEL: If price reaches $70,000 round number, expect a bounce \u2014 it's a magnet and support. Could be the first reliable Up call opportunity in hours.",
+      "LATE-WINDOW RISK: #9's loss means we should consider take_profit earlier in this volatile regime. A -$100 cushion with 5min left is NOT safe when candles can move $100+ in 5 minutes. Adjust take_profit to >70% + <5min in high-vol.",
+      "ORDER BOOK IS DIRECTIONAL AGAIN: The -0.77 imbalance is a useful signal \u2014 extreme ask-heavy preceded the $335 drop. In high-vol regimes, extreme book imbalance IS predictive (unlike moderate swings which are noise).",
+      "VOLUME MATTERS: The 20:00 hour has low volume (280 so far vs 1475 at 18:00). Low volume dumps can reverse sharply. High volume dumps tend to stick. Monitor this."
+    ]
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-03-18T21:07:57+00:00",
+    "btc_spot_price": 71343.51,
+    "macro_trend": "bear-to-range",
+    "macro_detail": "24h: -$3,362 ($74,685 \u2192 $71,324). 14 down / 10 up hourly candles. KEY SHIFT: last 2 hourly candles are BULL (+$142 at 20:00, +$109 at 21:00). The 20:00 candle that was -$343 at last journal REVERSED to close +$142. This is the first back-to-back hourly bull sequence since the selloff began at 18:00. Macro transitioning from pure bear to range/recovery.",
+    "micro_trend": "bull",
+    "micro_detail": "SMA5 > SMA20 BULL cross ($201 gap). Price at 56% of 4h range \u2014 mid-range, up from 1% at last entry! Last 1h: 8 up / 4 down. Last 4h: 24 up / 24 down (perfectly balanced). Price recovered from $70,500 low to $71,343 = +$843 off the lows.",
+    "rsi_regime": "neutral",
+    "rsi_value": 59.0,
+    "rsi_note": "RSI recovered from 36.6 \u2192 59.0 in 1 hour. First time in neutral territory sustainably. Was stuck in 22-47 oversold range for 2 hours before. The move above 50 + staying above confirms regime shift. Now at 59 \u2014 healthy, room in both directions. Watch for overbought above 70.",
+    "order_book_regime": "balanced",
+    "order_book_imbalance": 0.0976,
+    "order_book_note": "From extreme ask-heavy (-0.77) to nearly balanced (+0.10). The selling pressure has dissipated. Bid/ask walls roughly symmetrical (2.74 BTC each side). This is the calmest the book has been in 2+ hours. Suggests equilibrium/consolidation, not directional conviction.",
+    "funding_sentiment": "longs_pay",
+    "funding_rate": 2.418e-05,
+    "funding_note": "Still unchanged. Stale signal \u2014 hasn't updated since 16:00. Ignore until next funding period.",
+    "open_interest_btc": 86135.199,
+    "open_interest_note": "OI continued dropping: 86,592 \u2192 86,135 (-457 BTC since last entry, -677 total from peak). Falling OI + rising price = short covering rally, not new long accumulation. This is important: the bounce is driven by shorts closing, not fresh buyers. Short covering rallies can be sharp but often exhaust once the shorts are cleared.",
+    "key_levels": {
+      "support_4h": 70500.0,
+      "resistance_4h": 72000.5,
+      "current_range_position_pct": 56,
+      "note": "Price at mid-range. $70,500 was the capitulation low (tested once, massive bounce). $71,290 was the first bounce high, now being retested. $72,000 is the 4h resistance from early in the session. For Up to continue, needs to break $71,350 convincingly."
+    },
+    "prediction_performance": {
+      "record": "9W-4L",
+      "win_rate_pct": 69,
+      "current_streak": "3W (#10 take_profit, #12 take_profit, #13 hold)",
+      "note": "Adapted to regime shift successfully. #12 was the pivotal call \u2014 regime shift Up bet at 50/50 odds, surged to +$301, took profit at 95.5%. #13 followed with confirmed reversal signals, won +$46. #14 currently active Down (overbought reversal bet) \u2014 under pressure at 70.5% against. Exit management improved: 3 take_profits (all correct), 1 cut_loss (correctly limited damage on #11)."
+    },
+    "shifts_observed": [
+      "REGIME CHANGED: Bear \u2192 range/recovery. 2 consecutive hourly bull candles. SMA cross flipped bull. RSI recovered to neutral. Price at 56% of range (was 1%).",
+      "CAPITULATION CONFIRMED: The $70,500 low + massive volume bounce was indeed the capitulation our previous entry predicted. The -$370 candle at 20:05 was the climax sell.",
+      "SHORT COVERING RALLY: OI dropping + price rising = shorts closing. Not new longs entering. This means the rally is mechanically driven and may exhaust.",
+      "ORDER BOOK NORMALIZED: From extreme (-0.77) to balanced (+0.10). Selling pressure evaporated. But balanced book also means no strong directional bias.",
+      "OVERBOUGHT RSI DIDN'T CAUSE PULLBACK: RSI hit 78 and price kept going. The overbought-go-Down thesis (#14) is under pressure. In recovery regimes, overbought can persist longer than in trending bears.",
+      "20:00 HOURLY CANDLE REVERSED: Was -$343 at last journal, closed +$142. Massive intra-hour reversal. This was the macro turning point."
+    ],
+    "notes_for_future_self": [
+      "REGIME TRANSITIONS ARE THE HARDEST: Bear \u2192 range is where most losses occur. #11 loss was calling Down at the exact inflection. The framework (wait for RSI>50 + SMA flip) was too slow \u2014 the capitulation candle WAS the signal.",
+      "CAPITULATION CANDLE = CONFIRMATION: Future self: when you see a 300+ dollar candle on 2x+ normal volume followed by immediate reversal, THAT is the confirmation. Don't wait for RSI/SMA \u2014 those lag by 2-3 windows in fast moves.",
+      "SHORT COVERING \u2260 NEW TREND: OI dropping means shorts closing. Once the weakest shorts are squeezed, the buying pressure fades. Watch for OI to STABILIZE or RISE \u2014 that's when real buyers enter and Up becomes sustainable.",
+      "OVERBOUGHT IN RECOVERY \u2260 OVERBOUGHT IN TREND: RSI 78 in a fresh recovery rally doesn't mean the same thing as RSI 78 in a mature uptrend. The #14 Down call may be wrong because the regime rules are different post-capitulation.",
+      "CURRENT RISK: #14 is a Down bet in a recovering market. If it loses, that's 2 losses in transition zones (like #4, #5). The lesson: in regime transitions, favor the NEW regime direction or abstain.",
+      "WHAT'S WORKING: Take_profit exits (3/3 correct). Holding through adverse mid-window moves (#7 +$50 adverse, held, won). Regime shift bet (#12) was the session's best trade.",
+      "WHAT'S NOT WORKING: Calling against regime transitions (#4, #5, #11 all losses from fighting the turn). Overbought/oversold as reversal signals in strong momentum (RSI stayed oversold for hours during the bear, may stay overbought in recovery)."
+    ]
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-03-18T22:08:00+00:00",
+    "btc_spot_price": 71066.59,
+    "macro_trend": "bear",
+    "macro_detail": "24h: -$3,240 ($74,307 \u2192 $71,067). 14 down / 10 up hourly. Last 6h: bull(+281), bear(-498), bear(-24), bull(+142), bull(+49), bear(-197). The recovery rally (20:00-21:00) has stalled. 22:00 hour printing -$197 already \u2014 selling resuming. The 2-hour bull sequence was a dead cat bounce within the larger bear.",
+    "micro_trend": "bear",
+    "micro_detail": "SMA5 < SMA20 BEAR cross (flipped back from bull). Price at 39% of 4h range \u2014 dropped from 56% at last entry. Last 1h: 3 up / 9 down. Last 4h: 21 up / 27 down. The recovery gave way to renewed selling. Price back below $71,100.",
+    "rsi_regime": "neutral-to-oversold",
+    "rsi_value": 41.0,
+    "rsi_note": "RSI dropped from 59 \u2192 41 in 1 hour. Was neutral at last entry, now sliding toward oversold. The recovery RSI peak was ~78, then mean-reverted through 59 and now heading lower. Pattern: RSI oscillating between 25-78 throughout the session with no sustained regime.",
+    "order_book_regime": "balanced",
+    "order_book_imbalance": -0.045,
+    "order_book_note": "Nearly perfectly balanced (-0.04). Shifted dramatically from the extreme -0.84 at #16 entry and -0.71 at #18 recal. Order book has been wildly unreliable in this regime \u2014 swinging from -0.84 to +0.54 to -0.71 within an hour. It reflects momentary flow, not sustained direction. Extreme readings (>|0.7|) still correlate with 5-min moves but not 15-min outcomes.",
+    "funding_sentiment": "longs_pay",
+    "funding_rate": 2.418e-05,
+    "funding_note": "Unchanged since 16:00. Completely stale \u2014 6+ hours without an update. Not a signal.",
+    "open_interest_btc": 86000.594,
+    "open_interest_note": "OI continued dropping: 86,135 \u2192 86,001 (-134 BTC). Total drop from peak: -812 BTC. Falling OI + falling price again = longs still unwinding. The short covering rally at 20:00-21:00 didn't bring new longs in (OI didn't rise). Now the remaining longs are exiting on the renewed sell. Bearish positioning signal.",
+    "key_levels": {
+      "support_4h": 70500.0,
+      "resistance_4h": 71935.0,
+      "current_range_position_pct": 39,
+      "note": "$70,500 remains the capitulation low. $71,350 was the recovery high that couldn't hold. $71,000 is the immediate battle zone \u2014 price oscillating around it. Below $71,000 = bearish, above $71,350 = bullish. In between = range/no-man's-land."
+    },
+    "prediction_performance": {
+      "record": "9W-8L",
+      "win_rate_pct": 53,
+      "current_streak": "5L (#11, #14, #15, #16, #17) then possible W on #18",
+      "note": "Session had two distinct phases: TRENDING (9W-3L, 75%) and RANGE (0W-5L, 0%). All 5 range losses came from the 20:15-22:00 period when price oscillated $70,750-71,350 with no directional conviction. Edge exists ONLY in trending markets. In range: every signal (RSI, SMA, order book) is noise. #18 currently in favor (-$197) \u2014 may break the losing streak."
+    },
+    "shifts_observed": [
+      "RECOVERY FAILED: The 2-hour bull sequence (20:00-21:00) was a short covering rally, not a trend change. OI never rose = no new buyers. Now longs unwinding again.",
+      "SMA CROSS FLIPPED BACK BEARISH: The bull cross lasted ~2 hours (20:20-22:00) then reverted. Confirms the recovery was temporary.",
+      "RANGE REGIME CONFIRMED DEADLY: 5 straight losses from 20:15-22:00. The $71,000-71,350 range is genuine no-man's-land where 15-min outcomes are random.",
+      "VOLATILITY PATTERNS: $100-150 swings within each 15-min window are normal in this regime. This means cushions <$100 are not safe. Only cushions >$200 with <5min left are reliable for take_profit.",
+      "SELLING RESUMED: 22:00 candle -$197 after 2 hours of recovery. Back to bear-side of the range."
+    ],
+    "notes_for_future_self": [
+      "REGIME DETECTION IS THE #1 PRIORITY: Session is proof. Trending: 75% WR. Range: 0% WR. If you can't confidently identify a trend, ABSTAIN. A skipped window costs nothing; a range loss costs credibility.",
+      "HOW TO DETECT RANGE: SMA5 \u2248 SMA12 (gap <$50), RSI oscillating 35-65 without trending, price crossing above and below beat multiple times within a window, hourly candles alternating bull/bear with <$200 bodies. If 3+ of these are true: SKIP.",
+      "RANGE EXITS: The only profitable exits in range were take_profits (#6, #10, #12) \u2014 all with >85% odds and massive cushions. In range, only trade when you see an extreme setup (extreme book + capitulation candle + >$200 move).",
+      "SHORT COVERING RALLIES ARE TRAPS: OI dropping + price rising = shorts closing, not real demand. These rallies always exhaust. Don't switch to sustained Up calls during short covering \u2014 at most take one window then reassess.",
+      "ORDER BOOK IN RANGE IS NOISE: The book swung from -0.84 to +0.54 to -0.71 to -0.04 in 90 minutes. Ignore moderate book readings (|imbalance| < 0.6). Only extreme (>0.7) has any signal, and even then only for the next 5 min, not the full window.",
+      "THE $100 CUSHION ILLUSION: In this volatility regime, a $100 lead at the 10-min mark means nothing. #9 had -$99 and lost. #16 had -$67 and lost. Only #10 (-$318) and #12 (+$301) with massive cushions held. Minimum reliable cushion: $200+.",
+      "CURRENT STATE: Selling resumed. RSI 41 heading lower. SMA bear. OI dropping. If price breaks below $71,000 with conviction (big volume candle), could retest $70,500 lows. That would be the next high-conviction Down trade."
+    ]
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-03-18T23:07:57+00:00",
+    "btc_spot_price": 71236.72,
+    "macro_trend": "range",
+    "macro_detail": "24h: -$2,673 ($73,909 \u2192 $71,237). 13 down / 11 up hourly. Last 6h: bear(-498), bear(-24), bull(+142), bull(+49), bear(-110), bull(+83). Hourly candles alternating with small bodies (<$200). Classic range. The big bear moves are done \u2014 nothing larger than $110 in the last 3 hours.",
+    "micro_trend": "range",
+    "micro_detail": "SMA5 \u2248 SMA20 (gap $10!). RSI 47.9 \u2014 dead neutral. Price at 75% of 4h range. Last 1h: 7 up / 5 down. Last 4h: 20 up / 28 down. The range has TIGHTENED: recent oscillation is $71,000-$71,250, much narrower than the $70,500-$71,350 range from 2 hours ago.",
+    "rsi_regime": "neutral",
+    "rsi_value": 47.9,
+    "rsi_note": "RSI recovered from 25.9 to 47.9 \u2014 firmly neutral. No longer in the oversold-in-trend regime. This confirms the range: RSI is mean-reverting around 50, not trending in one direction. The extreme RSI readings (22, 78) from earlier are gone.",
+    "order_book_regime": "bid-heavy",
+    "order_book_imbalance": 0.7115,
+    "order_book_note": "Just flipped to extreme bid-heavy (+0.71) with 24 BTC on bids vs 4 on asks. BUT per previous entries: extreme book readings in range are noise \u2014 they flip every 5-10 minutes. Do not trade on this signal alone. The $117 spike just now may have been triggered by the bid wall but it doesn't predict the 15-min outcome.",
+    "funding_sentiment": "longs_pay",
+    "funding_rate": 2.418e-05,
+    "funding_note": "Unchanged for 7+ hours. Completely irrelevant signal. Will update at next funding period.",
+    "open_interest_btc": 85940.484,
+    "open_interest_note": "OI stabilized: 85,940 (was 85,892 at last entry). Barely changed in 1 hour. The long liquidation / short covering phase is OVER. OI flat + price flat = equilibrium. No more forced flows driving direction. This is why we're ranging.",
+    "key_levels": {
+      "support_4h": 70500.0,
+      "resistance_4h": 71486.14,
+      "current_range_position_pct": 75,
+      "note": "Range tightening: was $70,500-$71,935, now effectively $71,000-$71,250. $71,000 is strong support (tested 4+ times, held). $71,250 is resistance (multiple rejections). Price currently at $71,237 \u2014 near the top of the tight range."
+    },
+    "prediction_performance": {
+      "record": "12W-9L",
+      "win_rate_pct": 57,
+      "current_streak": "3W (#18, #20, #21) \u2014 all using adapted strategies",
+      "note": "SESSION EVOLUTION: Phase 1 trending bear (9W-3L 75%). Phase 2 range (0W-5L 0%). Phase 3 adapted (3W-1L 75%) using convergence + alternation. The alternation pattern (D/U/D/U) was 8/8 perfect and drove #20, #21 wins. #22 currently active (Down on alternation). Key learning: the strategy that works changes with the regime \u2014 adaptability IS the edge."
+    },
+    "shifts_observed": [
+      "RANGE CONFIRMED AND TIGHTENING: $71,000-$71,250 is the new band. Hourly bodies all <$150. SMA gap collapsed to $10. RSI neutral at 48.",
+      "OI STABILIZED: The forced flow phase (liquidations, short covering) is over. OI flat = no mechanical buyers or sellers. Pure spot-driven price action.",
+      "ALTERNATION PATTERN HOLDING: 8 consecutive D/U alternations. This is the strongest pattern we've found in range. #22 is the 9th test.",
+      "VOLATILITY DROPPING: Recent 5-min candles are smaller ($20-60 vs $100-300 earlier). Lower vol = smaller swings = cushions more likely to hold.",
+      "JUST SPIKED +$117: Price went from -$34 to +$83 above beat in 2 minutes during #22. This is the range's signature move \u2014 violent mean-reversion that kills directional bets. Our Down call on #22 is now at risk."
+    ],
+    "notes_for_future_self": [
+      "ALTERNATION IS THE BEST RANGE SIGNAL: 8/8 correct, drove 2 wins. But it WILL break eventually. When the range resolves into a new trend, the alternation will give a false signal. Watch for: increasing candle sizes, RSI trending instead of oscillating, SMA gap widening.",
+      "TIGHT RANGE = LOWER VOL = SMALLER CUSHIONS NEEDED: The $200 minimum cushion from earlier was for the high-vol regime. In this tighter range ($71K-$71.25K), a $50 cushion with 5min left might actually hold. Adjust thresholds to the current volatility.",
+      "OI FLAT = BREAKOUT WATCH: Extended periods of flat OI + tight range often precede breakouts. When OI starts rising again, pay attention \u2014 it means new positions are building for the next move. Direction of first OI increase + price move = the breakout direction.",
+      "THE $117 SPIKE IS A WARNING: Our #22 Down call went from -$34 to +$83 in 2 minutes. Even in 'low vol' range, these spikes happen. The alternation thesis may be right over the full window but the mid-window experience is painful.",
+      "NEXT SESSION PRIORITIES: (1) Build an explicit regime detector into a script so we don't have to eyeball it. (2) Add alternation pattern detection to the data pipeline. (3) Consider a 'skip' option when conviction is below 60% \u2014 the journal shows our losses cluster in low-conviction calls.",
+      "WHAT WON THIS SESSION: Trending markets (75% WR). Take_profit exits (4/4 = 100%). Regime shift bet (#12). Alternation in range (2/2). What lost: fighting regime transitions, calling against momentum, holding through late-window bounces without enough cushion."
+    ]
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-03-19T00:07:59+00:00",
+    "btc_spot_price": 71284.51,
+    "macro_trend": "range-to-bull",
+    "macro_detail": "24h: -$2,583 ($73,868 -> $71,285). Now 12 up / 12 down hourly \u2014 perfectly balanced! Last 8h: alternating bull/bear with small bodies. Last 3 hours: bull(+49), bear(-110), bull(+93), bull(+38). Two consecutive bull hours at 23:00 and 00:00 may signal the range resolving upward.",
+    "micro_trend": "bull",
+    "micro_detail": "SMA5 > SMA20 bull cross ($89 gap \u2014 widening from $28 at last entry). RSI 59.7 neutral. Price at 82% of 4h range \u2014 near the top. Last 1h: 7 up / 5 down. The micro trend has shifted bullish.",
+    "rsi_regime": "neutral",
+    "rsi_value": 59.7,
+    "rsi_note": "RSI stable around 55-60 for the last hour. No extremes. Healthy for continuation in either direction. The wild RSI swings (22-78) from earlier have settled.",
+    "order_book_regime": "bid-heavy",
+    "order_book_imbalance": 0.3148,
+    "order_book_note": "Bid-heavy (+0.31) with 20.8 BTC bids vs 10.8 asks. Moderate support. Book has been oscillating but current reading supports mild Up bias. Still treat with caution per previous journal entries \u2014 book readings in range are noisy.",
+    "funding_sentiment": "shorts_pay",
+    "funding_rate": -9.74e-06,
+    "funding_note": "MAJOR SHIFT: Funding flipped negative for the first time all session. Was +0.002418% (longs pay) since 16:00 \u2014 now -0.000974% (shorts pay). This means: (1) Short positions are crowded, (2) There is a cost to being short, (3) Structurally bullish signal. This is the most significant macro change in 8+ hours.",
+    "open_interest_btc": 85917.759,
+    "open_interest_note": "OI flat at 85,918 for 2+ hours. The liquidation/short covering phase is completely over. Equilibrium. Any new OI increase will signal fresh positioning \u2014 watch for this as the breakout catalyst.",
+    "key_levels": {
+      "support_4h": 70500.0,
+      "resistance_4h": 71451.22,
+      "current_range_position_pct": 82,
+      "note": "Price at 82% of range \u2014 pressing against resistance at $71,450. If this breaks, next target is $71,600-$71,700 (the recovery high from 20:30). Support at $71,100 (tested multiple times, held). The range is tightening with an upward bias."
+    },
+    "prediction_performance": {
+      "record": "14W-11L",
+      "win_rate_pct": 56,
+      "current_streak": "1L (#25 lost, Up call at +$4 margin evaporated)",
+      "note": "Session phases: Trending bear 9W-3L (75%). Range unadapted 0W-5L (0%). Range adapted 5W-3L (63%). Take-profit 5/5 perfect (100%). The adapted phase is now net positive. #26 currently active (Down, losing at +$38). Key meta-insight: win rate matters less than exit management \u2014 take_profit at 100% accuracy is the real edge."
+    },
+    "shifts_observed": [
+      "FUNDING FLIPPED NEGATIVE: First time all session. Shorts paying longs. Structurally bullish. This is the biggest macro signal change since the 18:00 selloff.",
+      "HOURLY NOW 12/12 BALANCED: Was 14 down / 10 up at last entry. Now perfectly balanced. The macro bear trend has been fully neutralized.",
+      "TWO CONSECUTIVE BULL HOURS: 23:00 (+$93) and 00:00 (+$38). If 01:00 is also bull, that is 3 in a row \u2014 potential trend confirmation.",
+      "RANGE TIGHTENED FURTHER: $71,100-$71,300 is the current band (was $71,000-$71,250). Volatility continuing to contract.",
+      "PRICE AT 82% OF RANGE: Pressing against resistance. Breakout watch."
+    ],
+    "notes_for_future_self": [
+      "FUNDING FLIP IS THE NEW EDGE: Negative funding = shorts paying. In traditional markets this is a bullish signal (crowded short). Test this over the next few windows \u2014 if BTC trends up while funding is negative, this becomes the primary directional indicator.",
+      "STOP CALLING DOWN IN RANGE: Every Down call in the $71,000-$71,300 range has been punished by late bounces. The structural floor at $71,100 holds. Until this breaks with conviction (big vol candle below $71,000), Down calls in range are negative EV.",
+      "THE SESSION IS ENDING WELL: After the brutal 0W-5L range phase, the adapted strategy recovered to positive (5W-3L since #18). The key adaptations that worked: (1) Convergence requirement, (2) Take-profit discipline, (3) Regime awareness.",
+      "EXIT MANAGEMENT > DIRECTION: 5/5 take-profit at 100%. Direction calls are 56% (barely above random). The real skill is not in predicting Up/Down but in managing the position once in it. Future skill: better entry timing (enter at 50/50 odds) + strict take-profit (exit at >85%).",
+      "FOR NEXT SESSION: Start by reading this journal + market structure entries. Build regime detector script. Prioritize take-profit exits. In range: only trade extreme setups with big cushions. Consider adding funding rate as a signal now that it has finally moved."
+    ]
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-03-19T01:07:58+00:00",
+    "btc_spot_price": 71061.86,
+    "macro_trend": "bear",
+    "macro_detail": "24h: -$3,010 ($74,072 -> $71,062). 13 down / 11 up hourly. KEY: 00:00 candle was -$244 \u2014 the biggest bear candle since the 18:00 -$498 selloff. The $71K support that held for 3 hours finally broke. Last 8h pattern: bear(-498), bear(-24), bull(+142), bull(+49), bear(-110), bull(+93), BEAR(-244), bull(+60 so far). The bear candles are getting larger while bull candles stay small.",
+    "micro_trend": "bear",
+    "micro_detail": "SMA5 < SMA20 BEAR cross ($142 gap \u2014 significant, widening). RSI 37.4 approaching oversold. Price at 23% of 4h range. Support at $70,945 (new low tested). This setup mirrors the 19:00-20:00 phase where we had 75% WR.",
+    "rsi_regime": "neutral-to-oversold",
+    "rsi_value": 37.4,
+    "rsi_note": "RSI dropping from 60 -> 37 over the last hour. Heading into oversold territory. In trending bears, oversold RSI persists and is NOT a reversal signal (session lesson from 19:00-20:00). Watch for sub-30 readings.",
+    "order_book_regime": "ask-heavy",
+    "order_book_imbalance": -0.413,
+    "order_book_note": "Ask-heavy (-0.41) with 14.2 BTC asks vs 5.9 bids. Paper thin bid wall (1.06 BTC). This mirrors the 19:00 structure that preceded the $70,500 capitulation.",
+    "funding_sentiment": "shorts_pay",
+    "funding_rate": -9.74e-06,
+    "funding_note": "Still negative (-0.000974%). Shorts paying longs. This is structurally bullish long-term but short-term the selling pressure is overwhelming. The funding signal may only matter on multi-hour timeframes, not 15-min windows.",
+    "open_interest_btc": 86115.589,
+    "open_interest_note": "OI RISING: 85,844 -> 86,116 (+272 BTC). This is the first sustained OI increase in 5+ hours. Rising OI + falling price = NEW SHORT POSITIONS being built. This is the early stage of a new bear leg \u2014 identical to the 18:00-19:00 pattern where OI rose while price dropped, preceding the capitulation at $70,500.",
+    "key_levels": {
+      "support_4h": 70944.56,
+      "resistance_4h": 71451.22,
+      "current_range_position_pct": 23,
+      "note": "$71,000 broken. New support at $70,945 (tested once). If this breaks, $70,500 capitulation low is the target. Resistance now at $71,100 (former support = resistance flip)."
+    },
+    "prediction_performance": {
+      "record": "16W-13L",
+      "win_rate_pct": 55,
+      "current_streak": "1L (#29 Up call lost -$57)",
+      "note": "Session totals after 29 resolved predictions. Take-profit: 6/6 (100%). Direction prediction: 55% (barely above coin flip). The edge is NOT in direction calling \u2014 it is in exit management. Phase breakdown: Trending 75%, Range-unaware 0%, Range-adapted 63%, Late-session 50%."
+    },
+    "shifts_observed": [
+      "SUPPORT BROKE: $71,000 floor that held for 3+ hours finally gave way. Price dropped to $70,945 \u2014 new session low area.",
+      "OI RISING AGAIN: +272 BTC from session low. Rising OI + falling price = new shorts. This pattern preceded the 19:00-20:00 capitulation. History may rhyme.",
+      "BEAR CANDLES GROWING: 00:00 candle -$244 vs previous bears -$110, -$57. Selling is intensifying, not exhausting.",
+      "BULL CANDLES SHRINKING: Last 3 bull hours: +$142, +$49, +$93. The bounces are getting less convincing. Current 01:00 only +$60 so far.",
+      "MACRO FULLY BEARISH AGAIN: The range/recovery phase (20:00-00:00) is over. The 00:00 -$244 candle decisively ended it."
+    ],
+    "notes_for_future_self": [
+      "THIS IS THE SECOND BEAR LEG: The first (18:00-20:00) went from $71,600 to $70,500 (-$1,100). This second leg started at $71,300 and has reached $70,945 so far (-$355). If the pattern repeats, target is $70,200-$70,400.",
+      "OI RISING = CONVICTION: Unlike the range phase where OI was flat, now OI is rising with new shorts. This gives directional conviction to Down calls. The range is OVER.",
+      "DOWN CALLS SHOULD REGAIN EDGE: This setup mirrors our best phase (19:00-20:00, 75% WR). SMA bear cross $142, RSI heading oversold, ask-heavy book, rising OI. Apply the trending bear playbook.",
+      "WATCH FOR CAPITULATION REPEAT: If price approaches $70,500 again, watch for the same capitulation pattern: massive volume candle + immediate reversal. That was the session's most profitable moment ($540 bounce).",
+      "FUNDING DISCONNECT: Funding is negative (bullish signal) but price is bearish. This creates a potential short squeeze if price bounces \u2014 shorts are paying to hold AND price is dropping. If the drop reverses, the squeeze could be violent. This is the risk to Down calls.",
+      "CRITICAL SESSION LEARNINGS TO CARRY FORWARD: (1) Take-profit at >85% + <5min = 100% accuracy. (2) Trending markets = 75% WR, range = 50%. (3) $200+ cushion needed in volatile regime. (4) OI direction + price direction = the positioning signal. (5) Exit management > direction prediction."
+    ]
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-03-19T02:07:58+00:00",
+    "btc_spot_price": 71168.25,
+    "macro_trend": "range",
+    "macro_detail": "24h: -$3,172. 13dn/11up. Last 6h: bull(+49), bear(-110), bull(+93), BEAR(-244), bull(+113), bull(+51). Pattern: bear legs get bought, bull legs get sold. Classic range. The 00:00 -$244 selloff was fully recovered by 01:00-02:00 (+$164). No sustained direction.",
+    "micro_trend": "range",
+    "micro_detail": "RSI 66.7 neutral-high. SMA gap $64 \u2014 borderline range/trend. Price at 57% of 4h range \u2014 mid. The $71K level continues to be the session's defining battleground.",
+    "rsi_regime": "neutral",
+    "rsi_value": 66.7,
+    "rsi_note": "RSI recovered from 22.7 oversold to 66.7 in 2 hours. Now neutral-high. No extreme.",
+    "order_book_regime": "balanced",
+    "order_book_imbalance": -0.1366,
+    "order_book_note": "Balanced (-0.14). The extreme ask readings (-0.77 at 02:05) get absorbed within minutes. Book remains unreliable for 15-min direction in this regime.",
+    "funding_sentiment": "shorts_pay",
+    "funding_rate": -9.74e-06,
+    "funding_note": "Still negative. Shorts paying since 00:00. Has not changed macro behavior \u2014 selling continues into the negative funding.",
+    "open_interest_btc": 86156.315,
+    "open_interest_note": "OI stable around 86,150-86,230. The new short building phase (from entry #7) has plateaued. No more aggressive positioning.",
+    "key_levels": {
+      "support_4h": 70902,
+      "resistance_4h": 71365,
+      "current_range_position_pct": 57,
+      "note": "$71,000 remains THE level. Tested as support 6+ times in 3 hours, bounces every time within 15 minutes. The floor is real but the ceiling at $71,300 is also real. Price trapped in $71,000-$71,300 band."
+    },
+    "prediction_performance": {
+      "record": "19W-14L",
+      "win_rate_pct": 58,
+      "current_streak": "1L (#33 floor crack)",
+      "note": "SESSION FINAL STATS after 10+ hours and 34 predictions: Take-profit 6/6 (100%). Trending bear phase 75% WR. $71K floor thesis 3W-1L (75%). Range unaware 0W-5L. Range adapted 63%. The session proved: (1) regime detection is everything, (2) exit management > direction, (3) support levels are the most reliable 15-min signal in range."
+    },
+    "shifts_observed": [
+      "$71K FLOOR IS UNKILLABLE: Just bounced from -$113 to +$53 in 2 minutes AGAIN. Every attempt to break $71K at the 15-min level gets bought. The macro is bearish but the micro floor holds.",
+      "RANGE REASSERTED: The 00:00 -$244 bear candle was fully recovered. We are back in the $71K-$71.3K band. Same range as 4 hours ago.",
+      "OI PLATEAUED: The new short building phase from entry #7 has stalled. OI flat = equilibrium again.",
+      "RSI MEAN-REVERTED: From 22.7 oversold back to 66.7 neutral. The RSI extremes continue to normalize within 1-2 hours.",
+      "#34 DOWN CALL AT RISK: Had -$113 cushion at recal, now +$53 against \u2014 the classic $71K bounce. This may be another premature Down call at support."
+    ],
+    "notes_for_future_self": [
+      "THE $71K FLOOR IS THE SINGLE BEST SIGNAL: In the last 3 hours, calling Up when price tests $71K has been 75% accurate. The floor absorbs selling and bounces within each 15-min window. Until $71K breaks on an HOURLY close (not just a 5-min wick), keep calling Up at $71K.",
+      "RANGE IS PERMANENT UNTIL IT ISN'T: This $71K-$71.3K range has lasted 5+ hours. Every breakdown attempt has been bought, every breakout attempt has been sold. Accept the range and trade accordingly.",
+      "SESSION SUMMARY FOR FUTURE SELF: 34 predictions in 10+ hours. The edge is NOT in predicting direction (58% = barely above coin flip). The edges are: (1) Take-profit at >85% + <5min = 100%, (2) Support level bounces = 75%, (3) Trending bear with confirmed regime = 75%. Everything else is noise.",
+      "WHAT TO BUILD NEXT: (1) Regime detector script (range vs trend), (2) Support/resistance level tracker, (3) Automatic take-profit trigger, (4) Skip/abstain option for low-conviction windows, (5) Funding rate signal testing."
+    ]
+  },
+  {
+    "id": 9,
+    "timestamp": "2026-03-19T03:08:03+00:00",
+    "btc_spot_price": 71085.47,
+    "macro_trend": "bear-grind",
+    "macro_detail": "24h: -$3,361. 14dn/10up. Last 8h pattern is CLEAR: alternating bear/bull hourly with bears larger. B(+142),B(+49),b(-110),B(+93),b(-244),B(+113),b(-60),B(+30). Bears: -110,-244,-60. Bulls: +142,+49,+93,+113,+30. Bear candles avg -138, bull avg +85. Net drift: DOWN. This is a slow grind lower, not a crash or range.",
+    "micro_trend": "neutral",
+    "micro_detail": "RSI 48 dead neutral. SMA gap $49 \u2014 right at the range/trend boundary. Price at 40% of 4h range. The micro trend has no conviction.",
+    "rsi_regime": "neutral",
+    "rsi_value": 48,
+    "rsi_note": "RSI perfectly neutral at 48. Has been oscillating 25-70 all session without sustaining any extreme. In the last 2 hours, settling around 45-55.",
+    "order_book_regime": "balanced",
+    "order_book_imbalance": 0.1426,
+    "order_book_note": "Balanced (+0.14). The extreme readings (-0.90, +0.84) from an hour ago have normalized. Book continues to be noise at 15-min resolution.",
+    "funding_sentiment": "shorts_pay",
+    "funding_rate": -9.74e-06,
+    "funding_note": "Still negative since 00:00. 3+ hours of shorts paying. Has not prevented the slow grind lower. Funding is not a useful 15-min signal.",
+    "open_interest_btc": 86270.276,
+    "open_interest_note": "OI stable around 86,270 for 2+ hours. Flat OI = no new aggressive positioning. The market is in wait-and-see mode.",
+    "key_levels": {
+      "support_4h": 70902,
+      "resistance_4h": 71365,
+      "current_range_position_pct": 40,
+      "note": "$71K still the axis. $71,050 tested as new support (02:45-03:00 closed at $71,055). $71,200 is micro resistance. The range is tightening: $71,050-$71,200 is the current band."
+    },
+    "prediction_performance": {
+      "record": "21W-16L",
+      "win_rate_pct": 57,
+      "current_streak": "2W (#37 take_profit, #38 active Up +$30)",
+      "note": "FINAL SESSION STATS: 38 predictions, 12+ hours. Take-profit 7/7 (100%). The session definitively proved that exit management is the primary edge. Direction prediction averaged 57% \u2014 meaningful but modest. The real alpha: (1) Regime detection determines strategy, (2) Take-profit at >85%+<5min never fails, (3) Support levels are the best directional signal in range, (4) Order book is noise at 15-min, (5) Polymarket odds can lead price."
+    },
+    "shifts_observed": [
+      "SLOW GRIND PATTERN EMERGED: Hourly candles alternating B/b but bears are larger (-138 avg vs +85 avg). Net effect: slow drift lower at ~$50/hour.",
+      "VOLATILITY COLLAPSED: Recent 5-min candles mostly $10-30. Compare to $100-370 earlier. The market is exhausted.",
+      "$71K FLOOR STILL HOLDS: Despite slow grind, price hasn't sustained below $71,000. Every dip to $71K gets bought.",
+      "OI FLAT FOR 2+ HOURS: No new positions being built. Market in equilibrium waiting for a catalyst."
+    ],
+    "notes_for_future_self": [
+      "SESSION COMPLETE SUMMARY: 38 predictions over 12+ hours. Started with scripts (CoinGecko -> Binance), built dashboard, iterated through 4 distinct market regimes. The system learned in real-time and documented everything.",
+      "THE THREE EDGES DISCOVERED: (1) Take-profit at >85%+<5min = 100% (7/7). (2) Trending bear with confirmed regime = 75%. (3) $71K support bounces = 75%. Everything else approached 50%.",
+      "WHAT FAILED: (1) Order book as directional signal (noise in range). (2) RSI extremes as reversal signals (persist in trends). (3) Calling against regime transitions. (4) Small cushions (<$100) in volatile regimes.",
+      "BUILD LIST FOR V2: (1) Regime detector script (SMA gap + RSI band + candle alternation). (2) Support/resistance auto-detection. (3) Odds-price divergence detector. (4) Automatic take-profit trigger. (5) Skip/abstain for low-conviction windows. (6) Funding rate signal testing on longer timeframes.",
+      "THE META-INSIGHT: Direction prediction at 15-min resolution in BTC is ~57% at best with full data. The edge is NOT in being right more often \u2014 it's in managing positions once entered. Take-profit discipline + regime awareness > better indicators."
+    ]
+  },
+  {
+    "id": 10,
+    "timestamp": "2026-03-19T04:07:59+00:00",
+    "btc_spot_price": 70750.05,
+    "macro_trend": "bear-crash",
+    "macro_detail": "24h: -$3,404. 14dn/10up. 04:00 candle: -$444 \u2014 second biggest of session (after 18:00 -$498). The $71.5K fakeout breakout reversed into a CRASH through $71K support. Price at $70,750 \u2014 approaching the $70,500 capitulation low from 8 hours ago. Pattern: breakout \u2192 fakeout \u2192 crash. Identical to the 18:00-20:00 sequence.",
+    "micro_trend": "bear-crash",
+    "micro_detail": "RSI 39 dropping fast. SMA gap $92 bearish and widening. Price crashed $465 from the beat in 8 minutes. This is NOT a slow grind \u2014 it is an acute selloff.",
+    "rsi_regime": "neutral-to-oversold",
+    "rsi_value": 39,
+    "rsi_note": "RSI dropping from 48 to 39 rapidly. Heading for oversold territory. In the previous crash (18:00-20:00), RSI went from neutral to 22 before capitulation.",
+    "order_book_regime": "ask-heavy",
+    "order_book_imbalance": -0.3018,
+    "order_book_note": "Ask-heavy (-0.30) with 25.9 BTC asks. Not as extreme as the -0.77/-0.90 readings earlier but selling is sustained. Bids at $70,800 (2.6 BTC) \u2014 thin.",
+    "funding_sentiment": "shorts_pay",
+    "funding_rate": -9.74e-06,
+    "funding_note": "Still negative. Now shorts are paying AND winning. The negative funding may have emboldened shorts \u2014 they are being paid to hold a winning position.",
+    "open_interest_btc": 86247.969,
+    "open_interest_note": "OI dropped -210 from the 86,458 peak. Falling OI + falling price = LONGS LIQUIDATING again. This is the same capitulation pattern from 19:00-20:00. History is rhyming.",
+    "key_levels": {
+      "support_4h": 70500,
+      "resistance_4h": 71528,
+      "current_range_position_pct": 24,
+      "note": "$70,750 current. $70,500 was the previous capitulation low. If it breaks, uncharted territory below $70,500. $71,000 is now resistance (was support for 6 hours). The $71,500 breakout high is distant memory."
+    },
+    "prediction_performance": {
+      "record": "24W-17L",
+      "win_rate_pct": 59,
+      "current_streak": "2W (#41 fakeout reversal, #42 active -$465)",
+      "note": "42 predictions over 14+ hours. Take-profit 9/9 (100%). The session proved adaptability \u2014 from trending bear to range to breakout to crash. #42 currently has the session's largest cushion ($465)."
+    },
+    "shifts_observed": [
+      "CRASH AFTER FAKEOUT: $71,500 breakout \u2192 reversal \u2192 crash to $70,750 in 30 minutes. Classic fakeout-to-flush pattern.",
+      "LONGS LIQUIDATING AGAIN: OI dropping + price dropping = forced selling. Same pattern as the 19:00-20:00 capitulation.",
+      "$71K FLOOR FINALLY BROKE: After holding for 6+ hours, the $71K floor gave way decisively. Price sliced through without bouncing.",
+      "CAPITULATION LOW $70,500 IN PLAY: Only $250 above the previous session low. If this breaks, new territory.",
+      "04:00 CANDLE -$444: Second biggest of entire session. Selling is ACUTE not gradual."
+    ],
+    "notes_for_future_self": [
+      "FAKEOUT \u2192 CRASH IS THE DEADLIEST PATTERN: The $71.5K breakout trapped longs who are now being liquidated. This is why #40 lost. Lesson: after a fakeout, the reversal can be MORE violent than the original move. The +$310 breakout reversed into -$444.",
+      "CAPITULATION WATCH AGAIN: Same setup as 19:00-20:00: falling OI, price approaching previous lows, extreme selling. Watch for the volume spike + immediate reversal that signaled capitulation last time. If $70,500 is tested with a massive wick and immediate bounce, that is the buy signal.",
+      "THIS IS NOW TRENDING BEAR AGAIN: RSI dropping, SMA widening, OI falling. This is our 75% WR regime. Down calls should be high conviction.",
+      "#42 HAS $465 CUSHION: The largest of any prediction. Per the $200 threshold, this should hold. Consider take_profit if odds reach >85% with <5min.",
+      "THE FULL SESSION ARC: $71,596 \u2192 $70,500 (bear) \u2192 $71,350 (recovery) \u2192 $71,000-71,300 (range) \u2192 $71,528 (breakout) \u2192 $70,750 (crash). A complete market cycle in 14 hours. The skill we build must handle ALL of these regimes."
+    ]
+  },
+  {
+    "id": 11,
+    "timestamp": "2026-03-19T05:07:00+00:00",
+    "btc_spot_price": 70854.37,
+    "macro_trend": "bear-grind",
+    "macro_detail": "24h: -$3,132. 14dn/10up. Last 8h: alternating B/b with bears dominating. The 04:00 -$393 candle was the crash; 05:00 candle is flat (-$4). Post-crash stabilization at $70,800-$70,850. The alternating pattern continues: b(-110), B(+93), b(-244), B(+113), b(-60), B(+160), b(-393), b(-4). Bear avg: -$200, Bull avg: +$122. Net drift: -$78/hour.",
+    "micro_trend": "range",
+    "micro_detail": "RSI 25 \u2014 deeply oversold. SMA gap $148 bearish. But price has STABILIZED at $70,800-$70,850 for 15+ minutes post-crash. This is the same post-crash stabilization we saw at $70,500 (19:00-20:00) and $71,000 (22:00-01:00). Support is forming.",
+    "rsi_regime": "oversold",
+    "rsi_value": 25,
+    "rsi_note": "RSI 25 \u2014 very oversold. Last time this low was the $70,500 capitulation at 20:00 which triggered a $540 bounce. The RSI is screaming for a bounce but in trending bears, oversold persists.",
+    "order_book_regime": "ask-heavy",
+    "order_book_imbalance": -0.6583,
+    "order_book_note": "Ask-heavy (-0.66) but price holding above $70,800. The asks are not pushing price down \u2014 absorption happening.",
+    "funding_sentiment": "shorts_pay",
+    "funding_rate": -9.74e-06,
+    "funding_note": "Unchanged since 00:00. 5+ hours of shorts paying.",
+    "open_interest_btc": 86501.441,
+    "open_interest_note": "OI recovered to 86,501 from 86,248 low (+253). Rising OI + stabilizing price = new positions being built. This could be new longs at support OR new shorts pressing. Direction of next big move will reveal which.",
+    "key_levels": {
+      "support_4h": 70700,
+      "resistance_4h": 71528,
+      "current_range_position_pct": 19,
+      "note": "$70,700-$70,800 is the new support zone. $70,500 capitulation low from 8 hours ago was NOT retested \u2014 price bounced at $70,700. This is a higher low. $71,000 is now resistance."
+    },
+    "prediction_performance": {
+      "record": "27W-18L",
+      "win_rate_pct": 60,
+      "current_streak": "2W (#45 support bounce)",
+      "note": "MARATHON SESSION: 46 predictions over 17+ hours. Take-profit 10/10 (100%). The session discovered and validated multiple edges across 5 distinct regimes. Win rate stabilized at 59-60%. The dataset is comprehensive and ready for skill development."
+    },
+    "shifts_observed": [
+      "POST-CRASH STABILIZATION: After the 04:00 -$393 crash, price stabilized at $70,800. Same pattern as the $70,500 and $71,000 levels. Support is forming.",
+      "HIGHER LOW: $70,700 bounce vs $70,500 previous low = higher low. Technically bullish if this holds.",
+      "RSI 25 = BOUNCE POTENTIAL: Last time RSI was this low, a $540 bounce followed. But this was at $70,500, now at $70,800. The bounce magnitude may be smaller.",
+      "OI RISING AT SUPPORT: +253 BTC of new positions at $70,800. If these are longs, the bounce is real. If shorts, another leg down."
+    ],
+    "notes_for_future_self": [
+      "THE MARATHON IS COMPLETE: 17+ hours, 46 predictions, 11 structure entries, 10/10 take-profits. This is the most comprehensive single-session dataset possible for building the Polymarket prediction skill.",
+      "FINAL EDGES CONFIRMED: (1) Take-profit >85%+<5min = 100%. (2) Support bounces at key levels = ~70%. (3) Trending bear with SMA>100 = 75%. (4) Don't call Down at support. (5) Order book is noise at 15-min except extreme readings in trends.",
+      "THE SKILL SHOULD ENCODE: Regime detection (SMA gap, RSI band, candle alternation), take-profit discipline, support/resistance awareness, and the meta-insight that exit management > direction prediction.",
+      "PRICE FULL CYCLE: $71,596 -> $70,500 -> $71,350 -> $71,000 range -> $71,528 fakeout -> $70,700 crash -> $70,850 stabilization. Every possible pattern in one session."
+    ]
+  },
+  {
+    "id": 12,
+    "timestamp": "2026-03-19T07:11:04+00:00",
+    "btc_spot_price": 70104.69,
+    "macro_trend": "crash",
+    "macro_detail": "24h: -$3,734. 14dn/10up. 07:00 candle -$433 \u2014 tied for biggest of session with 04:00 (-$393) and 18:00 (-$498). Two massive bear candles in 3 hours (-$393, -$433). This is an acute crash, not a grind. Price broke below $70,200 \u2014 uncharted session territory.",
+    "micro_trend": "crash",
+    "micro_detail": "RSI 19 \u2014 SESSION LOW. The previous RSI low was 22 at the $70,500 capitulation 10 hours ago. This is more extreme. Price dropped $479 in a single 15-min window.",
+    "rsi_regime": "extreme_oversold",
+    "rsi_value": 19,
+    "order_book_regime": "bid-heavy",
+    "order_book_imbalance": 0.2686,
+    "order_book_note": "Bid wall at $70,100 (8.6 BTC) but we know walls get eaten. The 23.5 BTC wall at $70,700 was absorbed 30 minutes ago.",
+    "funding_sentiment": "shorts_pay",
+    "funding_rate": -9.74e-06,
+    "open_interest_btc": 87532.305,
+    "open_interest_note": "OI EXPLODED to 87,532 \u2014 highest of entire session (+1,150 from the 86,381 low). Rising OI + crashing price = MASSIVE new short positions + long liquidations. This is a liquidation cascade.",
+    "key_levels": {
+      "support_4h": 70100,
+      "resistance_4h": 71528,
+      "current_range_position_pct": 0,
+      "note": "Price at absolute bottom. $70,000 psychological level is $100 below. If this breaks, $69K territory."
+    },
+    "prediction_performance": {
+      "record": "27W-22L",
+      "win_rate_pct": 55,
+      "current_streak": "#50 take_profit at 96.5%",
+      "note": "50 predictions, 20 hours. Take-profit 11/11 (100%). The crash phase is producing the session's best take-profit opportunities ($479 cushion on #50)."
+    },
+    "shifts_observed": [
+      "CRASH INTENSIFIED: $479 drop in single 15-min window. Largest move of session.",
+      "RSI 19 \u2014 most extreme oversold reading. Below the 22 that triggered $540 bounce.",
+      "OI EXPLOSION: +1,150 BTC from low. Liquidation cascade + aggressive new shorts.",
+      "$70,000 PSYCHOLOGICAL LEVEL IMMINENT: Only $100 above."
+    ],
+    "notes_for_future_self": [
+      "CAPITULATION WATCH CRITICAL: RSI 19 + $70K psychological + liquidation cascade. If a massive volume candle + immediate reversal appears here, it could be an even bigger bounce than the $540 from $70,500.",
+      "THE SESSION ARC IS COMPLETE: $71,596 -> $70,500 -> $71,528 -> $70,105. A full $1,500 range in 20 hours. Every pattern documented.",
+      "TAKE-PROFIT IS THE ONLY EDGE: 11/11 = 100%. Direction is 55%. The skill must be built around exit management."
+    ]
+  },
+  {
+    "id": 13,
+    "timestamp": "2026-03-19T08:09:00+00:00",
+    "btc_spot_price": 70145.0,
+    "macro_trend": "bear-stabilizing",
+    "macro_detail": "24h: -$3,900. 15dn/9up. 07:00 candle -$392 on MASSIVE volume (2,754 \u2014 highest of entire session by far). But 08:00 candle only -$46 on low volume (184). The acute selling from 07:00 is exhausting. Pattern: crash candle -> stabilization candle. Same as 04:00 (-$393) -> 05:00 (+$4).",
+    "micro_trend": "range",
+    "micro_detail": "RSI 38 recovering from 19 extreme. SMA gap $98 bearish. Price at 44% of 4h range \u2014 mid. Support $69,479 (session absolute low). Resistance $70,980.",
+    "rsi_regime": "neutral-to-oversold",
+    "rsi_value": 38,
+    "rsi_note": "RSI recovered from 19 (extreme) to 38. Heading toward neutral. The recovery from extreme oversold has historically preceded bounces in this session.",
+    "order_book_regime": "balanced",
+    "order_book_imbalance": -0.0139,
+    "order_book_note": "Perfectly balanced (-0.01). Post-crash equilibrium.",
+    "funding_sentiment": "shorts_pay_heavy",
+    "funding_rate": -3.012e-05,
+    "funding_note": "FUNDING TRIPLED at 08:00: -0.003% (was -0.001%). Shorts now paying 3x. This is the heaviest short-pay of the session. Structurally bullish \u2014 expensive to be short.",
+    "open_interest_btc": 87425.119,
+    "open_interest_note": "OI stabilizing around 87,400. Down from the 88,472 peak during the crash. The liquidation cascade is over.",
+    "key_levels": {
+      "support_4h": 69479,
+      "resistance_4h": 70980,
+      "current_range_position_pct": 44,
+      "note": "$69,479 was the absolute crash low (07:00 candle wick). $70,000 is psychological. $70,200 is immediate resistance. Price in the middle of the post-crash range."
+    },
+    "prediction_performance": {
+      "record": "29W-24L",
+      "win_rate_pct": 55,
+      "current_streak": "#54 active Up",
+      "note": "54 predictions, 20+ hours. Take-profit 12/12 (100%). The enriched data (taker, OI trend, L/S) is now live in fetch_polymarket.py. First recal with new data showed taker shift + crowded long warning."
+    },
+    "shifts_observed": [
+      "ENRICHED DATA LIVE: taker_pressure, oi_trend, long_short now in every fetch_polymarket call",
+      "FUNDING TRIPLED: -0.001% -> -0.003%. Heaviest short-pay of session. Structural short squeeze pressure.",
+      "07:00 CANDLE VOLUME RECORD: 2,754 volume \u2014 by far the highest hourly volume of the session. This was the capitulation volume.",
+      "STABILIZATION: 08:00 candle only -$46 on 184 vol. The acute crash is over. Post-crash consolidation phase.",
+      "L/S CROWDED LONG at 1.51: 60% long / 40% short among top traders. This is a squeeze risk if price drops \u2014 but also means sentiment is bullish.",
+      "TAKER SHIFTING: Average 0.54 (buyers) but latest candles 0.43, 0.42 \u2014 sellers taking over in the micro. Divergence between positioning (long) and flow (selling)."
+    ],
+    "notes_for_future_self": [
+      "THE ENRICHED DATA CHANGES EVERYTHING: L/S ratio at 1.51 crowded long + taker shifting to sellers = warning that the Up thesis is fragile. This combination would have helped avoid losses #48, #49.",
+      "VOLUME IS THE ULTIMATE SIGNAL: 07:00 candle at 2,754 volume is 4x anything else. That IS the capitulation. Volume spike + immediate stabilization = the real signal. Previous capitulations had high volume but not THIS high.",
+      "FUNDING AS SQUEEZE FUEL: -0.003% means shorts pay $21/hour per BTC. Over 8h funding period = $170 per BTC. This accumulates into squeeze pressure. Watch for sudden Up moves as shorts cover to avoid funding costs.",
+      "THE COMPLETE SIGNAL STACK: Price action + Order book + Funding + OI trend + Taker pressure + L/S ratio. All now available in one fetch. The skill should weight these based on regime: trending (trust RSI/SMA), range (trust support levels), crash (trust OI direction + volume).",
+      "SESSION MILESTONE: 54 predictions, 20+ hours, 13 structure entries. The dataset is extraordinary \u2014 every signal, every regime, every mistake documented. Time to build the skill."
+    ]
+  },
+  {
+    "id": 14,
+    "timestamp": "2026-03-19T09:09:00+00:00",
+    "btc_spot_price": 70095.0,
+    "macro_trend": "bear-recovering",
+    "macro_detail": "24h: -$4,086. 15dn/9up. Last 6h: b(-393), B(+4), b(-243), b(-392 on 2754 vol!), b(-206), B(+109). The 07:00 candle had SESSION RECORD volume (2,754). 08:00 continued selling (-$206). 09:00 is the first real bull candle (+$109) since 03:00. The acute crash phase may be ending.",
+    "micro_trend": "neutral",
+    "micro_detail": "RSI 45 recovering toward neutral. SMA gap $36 \u2014 nearly flat = transitioning out of trend. Post-crash stabilization around $70,000-$70,100.",
+    "rsi_regime": "neutral",
+    "rsi_value": 45,
+    "order_book_regime": "balanced",
+    "order_book_imbalance": 0,
+    "funding_sentiment": "shorts_pay_heavy",
+    "funding_rate": -3.012e-05,
+    "open_interest_btc": 87500,
+    "open_interest_note": "OI surging \u2014 massive new positions built during the crash. Rising OI at potential bottom = fuel for either direction.",
+    "key_levels": {
+      "support_4h": 69479,
+      "resistance_4h": 70980,
+      "current_range_position_pct": 40,
+      "note": "$69,479 crash low. $70,000 psychological. $70,200 immediate resistance."
+    },
+    "prediction_performance": {
+      "record": "31W-26L",
+      "win_rate_pct": 54,
+      "current_streak": "2W (#56,#57 taker-driven)",
+      "note": "58 predictions, 21+ hours. Take-profit 12/12 (100%). TAKER BUY RATIO emerged as the best new signal: #56 Down on 0.199 seller extreme = won. #57 Down on 0.35 trend = won. #58 Up on 0.803 buyer spike = active +$109."
+    },
+    "shifts_observed": [
+      "TAKER SIGNAL VALIDATED: 2W-0L on taker-driven calls (#56, #57). The avg trend matters more than single readings. Extreme readings (0.17-0.20 or 0.80+) are actionable.",
+      "09:00 BULL CANDLE: First real bull hourly (+$109) since 03:00. 6 hours of selling may be exhausting.",
+      "RSI RECOVERING: 19 -> 38 -> 45. Heading toward neutral from extreme oversold.",
+      "FUNDING STILL -0.003%: Shorts under heavy pressure. 3x normal cost to be short."
+    ],
+    "notes_for_future_self": [
+      "TAKER IS THE NEW PRIMARY SIGNAL: Avg trend (not single candle) predicts 15-min direction. Declining avg (0.66->0.35) = Down. Buyer spike (0.80+) after seller dominance = potential flip. Watch the avg, not the latest.",
+      "TAKER-PRICE DIVERGENCE: When taker says sellers but price bounces, the taker wins on the 15-min resolution. Proved on #57 (price +$53 but taker 0.175 -> closed -$36).",
+      "THE SIGNAL HIERARCHY AFTER 58 PREDICTIONS: (1) Take-profit at >85%+<5min = 100%. (2) Taker avg trend = best directional signal. (3) OI direction at extremes = capitulation detector. (4) Support levels = good in range. (5) Order book = noise.",
+      "THE SKILL SHOULD PRIORITIZE: Taker buy ratio trend as primary, with take-profit discipline as the exit strategy. Everything else is secondary."
+    ]
+  },
+  {
+    "id": 15,
+    "timestamp": "2026-03-19T10:09:00+00:00",
+    "btc_spot_price": 70430.0,
+    "macro_trend": "recovery",
+    "macro_detail": "24h: -$3,516. 15dn/9up. BUT 09:00 candle +$528 on 1,263 vol = the RECOVERY candle. This mirrors the $540 bounce from $70,500 at 20:00 yesterday. The crash ($71.5K->$69.5K) produced a V-shaped recovery. 10:00 already -$83 = some giveback.",
+    "micro_trend": "overbought-pullback",
+    "micro_detail": "RSI 70 = overbought after the +$528 surge. SMA gap $252 = strong bull cross. But taker just hit 0.095 (extreme seller) on latest candle = the pullback is starting.",
+    "rsi_regime": "overbought",
+    "rsi_value": 70,
+    "order_book_regime": "balanced",
+    "order_book_imbalance": 0,
+    "funding_sentiment": "shorts_pay_heavy",
+    "funding_rate": -3.012e-05,
+    "open_interest_btc": 87500,
+    "key_levels": {
+      "support_4h": 69479,
+      "resistance_4h": 70528,
+      "current_range_position_pct": 90,
+      "note": "Price near top of post-crash range. $70,500 is resistance. $70,000 is support."
+    },
+    "prediction_performance": {
+      "record": "34W-27L",
+      "win_rate_pct": 56,
+      "current_streak": "5W then cut on #62",
+      "note": "62 predictions, 22+ hours. Take-profit 12/12 (100%). Taker-driven calls 5W-1L (83%). The taker signal is the session's best late-discovery. The 0.095 extreme seller on #62 drove a taker-based cut \u2014 first signal-driven cut vs threshold-driven."
+    },
+    "shifts_observed": [
+      "+$528 RECOVERY CANDLE: 09:00 hour = massive V-bounce. Mirrors the 20:00 $540 bounce pattern.",
+      "TAKER EXTREMES GETTING MORE EXTREME: 0.095 is the lowest ever (previously 0.175). The flow signal is intensifying.",
+      "RSI 70 OVERBOUGHT: After recovering from 19 to 70 in 2 hours. The speed of this RSI move is significant.",
+      "FIRST TAKER-DRIVEN CUT: #62 cut at 69.5% (below threshold) because taker 0.095 was too extreme to ignore. The enriched data is now driving exit decisions."
+    ],
+    "notes_for_future_self": [
+      "TAKER EXTREMES IN CONTEXT: 0.095 seller in recovery = pullback signal (worked on #62 cut). 0.20 seller in crash = continuation (worked #56, failed #59 in recovery). The same taker reading means different things in different regimes.",
+      "THE FULL SIGNAL HIERARCHY (FINAL): (1) Take-profit >85%+<5min = 100% (12/12). (2) Taker avg trend = best directional, esp. divergence with price. (3) Taker extremes (<0.20 or >0.80) = actionable but regime-dependent. (4) OI direction = capitulation detector. (5) Support levels = range signal. (6) Order book = noise.",
+      "V-BOUNCE PATTERN: $71.6K->$70.5K->bounce->$71.5K->range->$71.5K fakeout->$69.5K crash->bounce->$70.5K. The market makes the same pattern at progressively lower levels.",
+      "SESSION DATA IS COMPREHENSIVE: 62 predictions, 15 structure entries, enriched signals, every regime documented. This is the complete training dataset for the skill."
+    ]
+  },
+  {
+    "id": 16,
+    "timestamp": "2026-03-19T11:08:00+00:00",
+    "btc_spot_price": 70143.65,
+    "macro_trend": "bear-grind",
+    "macro_detail": "24h: 14dn/10up. Last 4h: b(-206), B(+528), b(-379), B(+10). Violent V-shape swings. 11:00 only +10 = stabilizing.",
+    "micro_trend": "oversold",
+    "micro_detail": "RSI 18 \u2014 extreme oversold (matches 07:00 crash). SMA gap 158 bearish. Recovery fully given back.",
+    "rsi_regime": "extreme_oversold",
+    "rsi_value": 18,
+    "order_book_regime": "balanced",
+    "order_book_imbalance": 0,
+    "funding_sentiment": "shorts_pay_heavy",
+    "funding_rate": -3.012e-05,
+    "open_interest_btc": 87500,
+    "key_levels": {
+      "support_4h": 69479,
+      "resistance_4h": 70528,
+      "current_range_position_pct": 63
+    },
+    "prediction_performance": {
+      "record": "38W-27L",
+      "win_rate_pct": 58,
+      "current_streak": "7W",
+      "note": "66 predictions. 13/13 take-profits. Taker 8W-1L. Git + article done."
+    },
+    "shifts_observed": [
+      "RSI 18 again \u2014 same extreme as crash",
+      "Recovery +528 fully retraced",
+      "Git repo + article completed while agent runs"
+    ],
+    "notes_for_future_self": [
+      "RSI 18 + OI direction = the key. Falling OI = bounce. Rising OI = more pain.",
+      "7W streak from taker seller flow. Watch for avg shift above 0.55 = regime end."
+    ]
+  }
+]

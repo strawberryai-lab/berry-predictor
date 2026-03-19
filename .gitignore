@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Dashboard build output
+dashboard/dist/
+
+# macOS
+.DS_Store
+
+# Large data files (generated on demand)
+data/bitcoin/
+*.parquet
+
+# Claude config
+.claude/
